@@ -1,6 +1,6 @@
 //Maya ASCII 2027 scene
 //Name: Unit11_ElliotHorman_3DModelilng.ma
-//Last modified: Fri, Dec 11, 2026 01:50:28 AM
+//Last modified: Fri, Dec 11, 2026 02:19:01 AM
 //Codeset: 1252
 requires maya "2027";
 requires "stereoCamera" "10.0";
@@ -15,18 +15,18 @@ fileInfo "product" "Maya 2027";
 fileInfo "version" "2027";
 fileInfo "cutIdentifier" "202607171511-52c21617ee";
 fileInfo "osv" "Windows 11 Pro v2009 (Build: 26300)";
-fileInfo "UUID" "2B0E9C28-4B54-DFA1-CC70-2481A0FCD4CE";
+fileInfo "UUID" "16432E20-4826-4E47-34C7-10B624CCC728";
 fileInfo "license" "education";
 createNode transform -s -n "persp";
 	rename -uid "7E52C1EB-435F-4D3F-6879-42A9D5AAC77F";
-	setAttr ".t" -type "double3" 410.0606022296239 274.93923283545627 -141.4461214198644 ;
-	setAttr ".r" -type "double3" -27.600000000000069 1820.4000000001799 0 ;
+	setAttr ".t" -type "double3" -100.5663862039525 263.17953793397021 606.58344350716811 ;
+	setAttr ".r" -type "double3" -13.200000000000333 1783.1999999999987 0 ;
 	setAttr ".rpt" -type "double3" 2.9142471273229288e-14 -2.7886198518600137e-15 3.6903905652859067e-14 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "2660180F-44A0-F4E2-498E-17AA5A54367B";
 	setAttr -k off ".v";
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 544.37804237618934;
+	setAttr ".coi" 894.74462850937869;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -154813,12 +154813,16 @@ createNode mesh -n "SconceGlass1:LightsGlassShape" -p "SconceGlass1:LightsGlass"
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode transform -n "aiSkyDomeLight2";
 	rename -uid "B124CF47-408C-4F12-2FFD-72836958AA80";
-	setAttr ".t" -type "double3" 456.15111837706104 27.576951921632372 -1035.3399085773076 ;
-	setAttr ".r" -type "double3" 1.7988937324485679 0 0 ;
-	setAttr ".s" -type "double3" 1.0531865466931507 1.0531865466931507 1.0531865466931507 ;
+	setAttr ".t" -type "double3" 1700.9999999999998 -3 1348 ;
+	setAttr ".r" -type "double3" 0 -87.871032768554784 0 ;
+	setAttr ".s" -type "double3" 1.578264929908805 1.578264929908805 1.578264929908805 ;
+	setAttr ".rp" -type "double3" 456.15111837706104 27.576951921632372 -1035.3399085773076 ;
+	setAttr ".rpt" -type "double3" 2.2737367544323206e-13 0 3.865352482534945e-12 ;
+	setAttr ".sp" -type "double3" 456.15111837706104 27.576951921632372 -1035.3399085773076 ;
 createNode aiSkyDomeLight -n "aiSkyDomeLightShape2" -p "aiSkyDomeLight2";
 	rename -uid "95989C88-4CA2-866E-16B4-7880799AEB8C";
 	setAttr -k off ".v";
+	setAttr ".lp" -type "double3" 456.15111837706104 27.576951921632372 -1035.3399085773076 ;
 createNode UsdDefaultSettings -n "UsdDefaultRenderSettings";
 	rename -uid "0C81ACFA-4EF7-3A8A-B938-519F48CE48A2";
 	setAttr ".srl" -type "string" "#usda 1.0\n(\n    renderSettingsPrimPath = \"/Render/SceneRenderSettings\"\n)\n\ndef Scope \"Render\"\n{\n    def RenderSettings \"SceneRenderSettings\"\n    {\n        custom string adskUsd:externalCamera = \"|persp\" (\n            displayName = \"External Camera\"\n        )\n        rel products = </Render/BeautyProduct>\n    }\n\n    def RenderVar \"color\"\n    {\n        uniform string sourceName = \"color\"\n    }\n\n    def RenderProduct \"BeautyProduct\"\n    {\n        rel orderedVars = </Render/color>\n        token productName = \"./default.png\"\n    }\n}\n\n";
